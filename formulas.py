@@ -14,5 +14,6 @@ ROWS = [
 ]
 TRUNK = [r"\mathbf X\in\mathbb R^{n\times d}", r"\mathbf y\in\mathbb R^n"]
 TITLE = "Selamat Merayakan Natal"
+TAGLINE = "Data brings us insights, but humanity brings us together"
 TEAM = "Tim Data MKAP"
 CROWN = r"\hat y=f_\theta(\mathbf{x})"

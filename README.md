@@ -1,5 +1,6 @@
-# Data Science Christmas Tree 
-Video ucapan Natal orisinal untuk Tim Data MNC Kapital . Bentuk pohon Natal disusun oleh 19 ekspresi statistik dan data science, dirender dari LaTeX asli. Background crimson, rumus hijau neon, pita emas, salju, aliran bit, histogram, scatter plot, line chart dan jaringan neural. Grafik dekoratif hanya ilustrasi, bukan data perusahaan.
+# Data Science Christmas Tree — Cinematic Edition
+
+Video ucapan Natal orisinal untuk Tim Data MKAP. Bentuk pohon Natal disusun oleh 19 ekspresi statistik dan data science, dirender dari LaTeX asli. Background crimson, rumus hijau neon, pita emas, salju, aliran bit, histogram, scatter plot, line chart dan jaringan neural. Grafik dekoratif hanya ilustrasi, bukan data perusahaan.
 
 ## Render di Windows atau Linux
 - Memerlukan Python 3.10+ dan FFmpeg yang tersedia di PATH.
@@ -12,7 +13,7 @@ PowerShell:
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python render_cinematic.py --output DataScienceChristmasTree_Cinematic.mp4
+python render_cinematic.py --output DataScienceChristmasTree_Cinematic_Tagline.mp4
 ```
 
 Linux: aktifkan venv dengan `source .venv/bin/activate`.
@@ -38,3 +39,5 @@ Opsi preview ringan: `--width 720 --fps 24`. Opsi `--stills` untuk lima gambar k
 Python + Tectonic LaTeX + PyMuPDF + Pillow + NumPy + SciPy + FFmpeg.
 1080 x 1920, 30 FPS, 17 detik, MP4 H.264/AAC; musik sintetis orisinal.
 Animasi ini memakai renderer Python khusus, bukan Manim.
+
+Edisi Tagline: teks tepat di bawah ucapan Natal: “Data brings us insights, but humanity brings us together”.

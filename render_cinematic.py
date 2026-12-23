@@ -1,19 +1,19 @@
 """Original cinematic data science Christmas greeting.
 Real bold LaTeX glyph atlas; deterministic 2.5-D animation and original synthesized score.
-Run: python render_cinematic.py --output DataScienceChristmasTree_Cinematic.mp4
+Run: python render_cinematic.py --output DataScienceChristmasTree_Cinematic_Tagline.mp4
 """
 from pathlib import Path
 import argparse, math, subprocess, tempfile, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 from matplotlib.font_manager import FontProperties, findfont
-from formulas import ROWS, TRUNK, CROWN, TITLE, TEAM
+from formulas import ROWS, TRUNK, CROWN, TITLE, TAGLINE, TEAM
 
 ROOT=Path(__file__).resolve().parent
 p=argparse.ArgumentParser()
 p.add_argument('--width',type=int,default=1080)
 p.add_argument('--fps',type=int,default=30)
-p.add_argument('--output',default='DataScienceChristmasTree_Cinematic.mp4')
+p.add_argument('--output',default='DataScienceChristmasTree_Cinematic_Tagline.mp4')
 p.add_argument('--stills',action='store_true')
 args=p.parse_args()
 W=args.width; H=W*16//9; S=W/720
@@ -91,6 +91,14 @@ def text_sprite(s,size,family='DejaVu Serif',max_width=650):
  ImageDraw.Draw(m).text((2-box[0],2-box[1]),s,font=font,fill=255)
  return sprite(m,(255,238,175),(255,166,18),False)
 title=text_sprite(TITLE,37)
+def tagline_sprite(s):
+ font=ImageFont.truetype(findfont(FontProperties(family='DejaVu Serif',style='italic',weight='normal')),round(19*S))
+ while font.getlength(s)>645*S:
+  font=ImageFont.truetype(font.path,font.size-1)
+ b=font.getbbox(s); mask=Image.new('L',(b[2]-b[0]+4,b[3]-b[1]+4))
+ ImageDraw.Draw(mask).text((2-b[0],2-b[1]),s,font=font,fill=255)
+ return sprite(mask,(255,235,191),(224,153,49),False)
+tagline=tagline_sprite(TAGLINE)
 team=text_sprite(TEAM,29,'DejaVu Sans')
 
 def paste(im,sp,x,y,alpha=1,scale=1,angle=0):
@@ -204,7 +212,7 @@ def star(im,draw,t,a):
   length=(92 if ang in (0,math.pi/2) else 56)*pulse*a
   # Draw only short gold rays outside star, not over its facets.
   for sign in (-1,1):
-   if length>53 and not (ang==math.pi/2 and sign==1):
+   if length>53 and ang!=math.pi/2:
     line(draw,[(cx+sign*53*math.cos(ang),cy+sign*53*math.sin(ang)),(cx+sign*length*math.cos(ang),cy+sign*length*math.sin(ang))],(240,176,65),1)
 def frame(t):
  im=base.copy(); glow=Image.new('RGB',(W//4,H//4)); gd=ImageDraw.Draw(glow)
@@ -309,7 +317,9 @@ def frame(t):
  star(im,ImageDraw.Draw(im),t,a)
  # Last scene: greeting fades on top and signature holds below the tree.
  title_a=smooth((t-11.2)/.9);team_a=smooth((t-11.85)/.9)
- paste(im,title,360,91+13*(1-title_a),title_a)
+ paste(im,title,360,73+10*(1-title_a),title_a)
+ tagline_a=smooth((t-11.45)/.85)
+ paste(im,tagline,360,117+6*(1-tagline_a),tagline_a)
  paste(im,team,360,1137+10*(1-team_a),team_a)
  if team_a>0:
   d=ImageDraw.Draw(im)
