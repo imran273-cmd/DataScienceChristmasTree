@@ -1,0 +1,25 @@
+\documentclass[12pt,multi=mathpage,border=1pt]{standalone}
+\usepackage{amsmath,amssymb}
+\newenvironment{mathpage}{}{}
+\standaloneenv{mathpage}
+\begin{document}
+\boldmath
+\begin{mathpage}$\displaystyle \bar{x}=\tfrac{1}{n}\sum\nolimits_i x_i$\end{mathpage}
+\begin{mathpage}$\displaystyle s^2=\tfrac{1}{n-1}\sum\nolimits_i(x_i-\bar{x})^2$\end{mathpage}
+\begin{mathpage}$\displaystyle \rho=\operatorname{Cov}(X,Y)/(\sigma_X\sigma_Y)$\end{mathpage}
+\begin{mathpage}$\displaystyle z=(x-\mu)/\sigma$\end{mathpage}
+\begin{mathpage}$\displaystyle P(A\mid B)=P(B\mid A)P(A)/P(B)$\end{mathpage}
+\begin{mathpage}$\displaystyle H(X)=-\sum\nolimits_xp(x)\log_2p(x)$\end{mathpage}
+\begin{mathpage}$\displaystyle \hat y=\mathbf w^\top\mathbf x+b$\end{mathpage}
+\begin{mathpage}$\displaystyle \sigma(z)=1/(1+e^{-z})$\end{mathpage}
+\begin{mathpage}$\displaystyle \mathrm{MSE}=\sum\nolimits_i(y_i-\hat y_i)^2/n$\end{mathpage}
+\begin{mathpage}$\displaystyle \mathcal L=-\sum\nolimits_k y_k\log\hat p_k$\end{mathpage}
+\begin{mathpage}$\displaystyle F_1=2PR/(P+R)$\end{mathpage}
+\begin{mathpage}$\displaystyle \theta_{t+1}=\theta_t-\eta\nabla_\theta\mathcal L(\theta_t)$\end{mathpage}
+\begin{mathpage}$\displaystyle \mathrm{softmax}(z)_i=\frac{e^{z_i}}{\sum_j e^{z_j}}$\end{mathpage}
+\begin{mathpage}$\displaystyle P=\frac{TP}{TP+FP}$\end{mathpage}
+\begin{mathpage}$\displaystyle R=\frac{TP}{TP+FN}$\end{mathpage}
+\begin{mathpage}$\displaystyle R^2=1-\frac{SS_{\mathrm{res}}}{SS_{\mathrm{tot}}}$\end{mathpage}
+\begin{mathpage}$\displaystyle \mathbf X\in\mathbb R^{n\times d}$\end{mathpage}
+\begin{mathpage}$\displaystyle \mathbf y\in\mathbb R^n$\end{mathpage}
+\begin{mathpage}$\displaystyle \hat y=f_\theta(\mathbf{x})$\end{mathpage}\end{document}
