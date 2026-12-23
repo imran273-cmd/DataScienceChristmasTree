@@ -2,6 +2,24 @@
 
 Video ucapan Natal orisinal untuk Tim Data MKAP. Bentuk pohon Natal disusun oleh 19 ekspresi statistik dan data science, dirender dari LaTeX asli. Background crimson, rumus hijau neon, pita emas, salju, aliran bit, histogram, scatter plot, line chart dan jaringan neural. Grafik dekoratif hanya ilustrasi, bukan data perusahaan.
 
+## Filosofi Data Science Christmas Tree
+
+<p align="center">
+  <img src="assets/data-science-pyramid.svg" alt="Piramida Data Science dari Dataset X dan y, Statistics &amp; Probability dan Data Analysis, Machine Learning dan Optimization, Model Evaluation, hingga Prediction." width="680">
+</p>
+
+Pohon Natal ini menggambarkan **hierarki konseptual Data Science**, dari data sebagai fondasi hingga prediksi sebagai hasil model.
+
+| Bagian pohon | Makna |
+| --- | --- |
+| Batang — Dataset | Matriks fitur X dan vektor target y. |
+| Dasar — Statistics & Probability / Data Analysis | Memahami distribusi, hubungan, dan pola data. |
+| Tengah — Machine Learning / Optimization | Membangun model dan mengoptimalkan parameter. |
+| Atas — Model Evaluation | Mengukur kinerja dan kualitas prediksi. |
+| Puncak — Prediction | Menghasilkan estimasi atau prediksi dari data baru. |
+
+Diagram ini bersifat konseptual; pada praktiknya, evaluasi dan optimisasi model dapat berlangsung secara iteratif.
+
 ## Render di Windows atau Linux
 - Memerlukan Python 3.10+ dan FFmpeg yang tersedia di PATH.
 - Atlas PNG transparan dan PDF hasil kompilasi LaTeX disertakan.
