@@ -1,6 +1,6 @@
 # Data Science Christmas Tree 
 
-Video ucapan Natal orisinal untuk Tim Data MKAP. Bentuk pohon Natal disusun oleh 19 ekspresi statistik dan data science, dirender dari LaTeX asli. Background crimson, rumus hijau neon, pita emas, salju, aliran bit, histogram, scatter plot, line chart dan jaringan neural. Grafik dekoratif hanya ilustrasi, bukan data perusahaan.
+Video ucapan Natal orisinal untuk Tim Data MNC Kapital. Bentuk pohon Natal disusun oleh 19 ekspresi statistik dan data science, dirender dari LaTeX asli. Background crimson, rumus hijau neon, pita emas, salju, aliran bit, histogram, scatter plot, line chart dan jaringan neural. Grafik dekoratif hanya ilustrasi, bukan data perusahaan.
 
 ## Filosofi Data Science Christmas Tree
 
